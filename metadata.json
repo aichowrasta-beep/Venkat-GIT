@@ -1,0 +1,7 @@
+{
+  "name": "AI Tech Chowrasta",
+  "description": "The ultimate tech crossroads for students. A comprehensive AI-powered platform featuring study synthesis, real-time voice tutoring, career path architecture, and visual content generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
